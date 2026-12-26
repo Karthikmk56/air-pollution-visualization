@@ -2,7 +2,7 @@
 
 Interactive visualizations of hourly air-quality data for major Chinese cities in 2023.
 
-**Kent State University · 4-member team — my role: chart implementation**
+**Kent State University**
 
 ## Data
 - 350,000+ rows across 50+ daily CSV files
